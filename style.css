@@ -77,7 +77,6 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 24px 24px; }
 .step { color: var(--accent); font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
 .steps h2 { font-size: 26px; font-weight: 700; line-height: 1.2; margin: 6px 0 10px; }
 .steps p { color: var(--muted); font-size: 17px; line-height: 25px; margin: 0; }
-.privacy { color: var(--muted); text-align: center; font-size: 15px; margin: 40px 0 0; }
 footer { margin-top: 48px; padding: 24px; text-align: center; color: var(--muted); font-size: 14px; }
 footer nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 8px; }
 footer a { color: var(--accent); }
